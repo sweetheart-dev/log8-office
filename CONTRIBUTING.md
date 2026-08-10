@@ -41,6 +41,7 @@ python3 scripts/smoke_test.py --base-url http://127.0.0.1:19000
 log8-office/
 ├── backend/          # Flask 백엔드
 │   ├── app.py        # 진입점 (기본 포트 19000)
+│   ├── routes/       # 기능 경계별 Flask Blueprint
 │   └── *_utils.py    # 기능별 유틸리티 모듈
 ├── frontend/         # Phaser 픽셀게임 프론트엔드
 │   └── index.html    # 메인 UI (인라인 CSS/JS 단일 파일 — 게임 로직 전부 포함)
@@ -56,10 +57,10 @@ log8-office/
 
 #### 백엔드 (`backend/`)
 
-- 진입점은 `app.py` 한 파일로 유지.
+- `app.py`는 애플리케이션 조립과 아직 분리하지 않은 핵심 라우트를 유지.
+- 응집된 기능 경계는 `routes/` 아래 Flask Blueprint로 분리.
 - 기능 단위 로직은 `*_utils.py` 모듈로 분리 (`agent_utils.py`, `auth_utils.py` 등).
 - Python 3.10+ 기능(`X | Y` union, match/case 등) 사용 가능.
-- Flask 블루프린트 없이 단순 라우팅 유지 (소규모 프로젝트).
 
 #### 프론트엔드 (`frontend/`)
 

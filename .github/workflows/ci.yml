@@ -29,6 +29,11 @@ jobs:
           cp state.sample.json state.json || true
           cp join-keys.sample.json join-keys.json || true
 
+      - name: Run backend unit tests
+        env:
+          PYTHONPATH: backend
+        run: python -m unittest discover -s tests -v
+
       - name: Start server in background
         run: python backend/app.py &
 
