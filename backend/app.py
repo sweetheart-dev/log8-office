@@ -789,6 +789,7 @@ app.register_blueprint(assets_blueprint)
 
 
 if __name__ == "__main__":
+    backend_host = os.environ.get("STAR_BACKEND_HOST", "127.0.0.1").strip() or "127.0.0.1"
     raw_port = os.environ.get("STAR_BACKEND_PORT", "19000")
     try:
         backend_port = int(raw_port)
@@ -801,7 +802,7 @@ if __name__ == "__main__":
     print("log8-office - Backend State Service")
     print("=" * 50)
     print(f"State file: {STATE_FILE}")
-    print(f"Listening on: http://0.0.0.0:{backend_port}")
+    print(f"Listening on: http://{backend_host}:{backend_port}")
     if backend_port != 19000:
         print(f"(Port override: set STAR_BACKEND_PORT to change; current: {raw_port})")
     else:
@@ -822,4 +823,4 @@ if __name__ == "__main__":
             print("Security hardening: OK")
     print("=" * 50)
 
-    app.run(host="0.0.0.0", port=backend_port, debug=False)
+    app.run(host=backend_host, port=backend_port, debug=False)
