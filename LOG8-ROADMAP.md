@@ -56,7 +56,7 @@
 
 ## 📦 현재 상태
 
-- **저장소**: `IISweetHeartII/log8-office` (main 브랜치)
+- **저장소**: `sweetheart-dev/log8-office` (main 브랜치)
 - **프론트엔드**: `frontend/index.html` **단일 파일 5261줄** (HTML/CSS/JS/i18n/Phaser 게임 전부 인라인)
 - **백엔드**: Flask (`backend/app.py` + `*_utils.py` 모듈). 의존성 = flask, pillow.
 

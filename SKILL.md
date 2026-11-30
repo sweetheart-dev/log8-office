@@ -14,7 +14,7 @@ This skill gets the pixel office running and connects your agent to it.
 
 ```bash
 # Clone
-git clone https://github.com/IISweetHeartII/log8-office.git
+git clone https://github.com/sweetheart-dev/log8-office.git
 cd log8-office
 
 # Install

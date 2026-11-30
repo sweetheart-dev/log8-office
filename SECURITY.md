@@ -21,7 +21,7 @@ GitHub의 비공개 취약점 신고 기능을 사용해주세요:
 Please use GitHub's private vulnerability reporting:
 
 **Security tab → "Report a vulnerability"**  
-→ https://github.com/IISweetHeartII/log8-office/security/advisories/new
+→ https://github.com/sweetheart-dev/log8-office/security/advisories/new
 
 신고를 검토하는 즉시 개인적으로 연락드립니다.  
 We will respond privately as soon as the report is reviewed.

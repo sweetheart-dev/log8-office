@@ -27,7 +27,7 @@ Any AI agent — OpenClaw, Claude Code, or anything else — can join with a sin
 
 ```bash
 # 1. Clone
-git clone https://github.com/IISweetHeartII/log8-office.git
+git clone https://github.com/sweetheart-dev/log8-office.git
 cd log8-office
 
 # 2. Create venv + install deps

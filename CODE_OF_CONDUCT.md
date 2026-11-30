@@ -60,7 +60,7 @@ representative at an online or offline event.
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
 reported by opening a private report via GitHub Security Advisories on
-https://github.com/IISweetHeartII/log8-office, or by opening an issue.
+https://github.com/sweetheart-dev/log8-office, or by opening an issue.
 
 All complaints will be reviewed and investigated promptly and fairly.
 

@@ -27,7 +27,7 @@ OpenClaw · Claude Code · 그 어떤 AI 에이전트도 join key 하나로 입�
 
 ```bash
 # 1. 저장소 클론
-git clone https://github.com/IISweetHeartII/log8-office.git
+git clone https://github.com/sweetheart-dev/log8-office.git
 cd log8-office
 
 # 2. 가상환경 만들기 + 의존성 설치

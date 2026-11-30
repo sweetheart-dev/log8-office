@@ -27,7 +27,7 @@ OpenClaw・Claude Code・その他どんなAIエージェントでも、join key
 
 ```bash
 # 1. クローン
-git clone https://github.com/IISweetHeartII/log8-office.git
+git clone https://github.com/sweetheart-dev/log8-office.git
 cd log8-office
 
 # 2. 仮想環境作成＋依存関係インストール

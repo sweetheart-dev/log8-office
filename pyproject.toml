@@ -13,7 +13,7 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/IISweetHeartII/log8-office"
-Repository = "https://github.com/IISweetHeartII/log8-office"
-Issues = "https://github.com/IISweetHeartII/log8-office/issues"
-Changelog = "https://github.com/IISweetHeartII/log8-office/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/sweetheart-dev/log8-office"
+Repository = "https://github.com/sweetheart-dev/log8-office"
+Issues = "https://github.com/sweetheart-dev/log8-office/issues"
+Changelog = "https://github.com/sweetheart-dev/log8-office/blob/main/CHANGELOG.md"
